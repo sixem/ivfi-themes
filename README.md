@@ -60,6 +60,11 @@ Contributed by: [@evwltrs](https://github.com/evwltrs)
 > _A simple bright, white theme._
 <img src="./previews/White.png"/>
 
+## System
+> _Follows your system appearance: White in light mode and the built-in IVFi theme in dark mode._
+
+Install the `System` and `White` folders together under your themes directory.
+
 <br/>
 
 <h1>Do you want to contribute?</h1>
